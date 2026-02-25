@@ -1,5 +1,5 @@
 ## Hi there I'm Julie
-I'm studying chemistry at EPFL. 
+I'm studying chemistry at EPFL. <br>
 💬 To contact me: julie.schweizer@epfl.ch
 
 <!--
